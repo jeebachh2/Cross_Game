@@ -1,0 +1,33 @@
+.grid-wrapper {
+    max-width: 500px;
+    display: grid;
+    place-items: center;
+    min-height: 100vh;
+}
+
+.grid {
+     display: grid;
+     grid-template-columns: repeat(3, 1fr);
+    
+     
+     gap: 15px;
+    margin: 0 auto;
+    width: 500px;
+   
+    
+}
+
+.turn_highlight {
+    color: white;
+}
+
+.reset {
+    padding: 2rem;
+    color: white;
+    background-color: var(--resetGreen);
+    border-radius: 10px;
+    border: none;
+    width: 100%;
+
+
+}
